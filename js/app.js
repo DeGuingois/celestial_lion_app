@@ -411,7 +411,12 @@
         $('uSkip').addEventListener('click', function () { $('uRes').hidden = true; pending = null; });
         btn.disabled = false;
       })
-      .catch(function (e) { res('<p class="err">La vérification a échoué : ' + esc(e.message) + '. Réessaie plus tard.</p>'); btn.disabled = false; });
+      .catch(function (e) {
+        // 404 : le dépôt BSData n'existe plus sur GitHub (retiré le 12/11/2026 après une demande DMCA de Games Workshop).
+        if (/ : 404$/.test(e.message)) res('<p class="err">La base BSData n\'est plus disponible : elle a été retirée de GitHub le 12 novembre 2026, à la demande de Games Workshop.</p><p>Rien n\'est perdu : tes fiches restent celles du ' + esc(frDate(D.meta.date)) + ' et marchent normalement. Pour corriger ou ajouter une fiche, envoie une capture BattleBase à Claude.</p>');
+        else res('<p class="err">La vérification a échoué : ' + esc(e.message) + '. Réessaie plus tard.</p>');
+        btn.disabled = false;
+      });
   }
   function detDiff(oldF, newF) {
     var out = [];
