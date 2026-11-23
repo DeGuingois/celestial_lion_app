@@ -1,0 +1,395 @@
+{
+ "id": "cl-2k-anti-necron",
+ "name": "CL - 2K - Anti-Necron",
+ "subtitle": "Warhammer 40 000 · V11 · Space Marines",
+ "points": "1990 / 2000 pts",
+ "size": "Strike Force · 3 DP",
+ "disposition": "Take and Hold",
+ "warlord": "Capitaine Terminator",
+ "detachments": [
+  "Devastator Brethren",
+  "Gravis Siege Force",
+  "Terminator Storm Force"
+ ],
+ "enhancements": [
+  {
+   "name": "Champion of the First Company",
+   "on": "Capitaine Terminator"
+  }
+ ],
+ "faction": "Imperium - Space Marines.json",
+ "units": [
+  {
+   "id": "draxus-lourds",
+   "label": "Draxus + 10 Intercesseurs lourds",
+   "menu": "Draxus et Intercesseurs lourds",
+   "role": "Objectif · Anti-Necron",
+   "points": "110 + 230 pts",
+   "datasheets": [
+    {
+     "name": "Inquisitor Draxus",
+     "source": "Imperium - Space Marines.json"
+    },
+    {
+     "name": "Heavy Intercessor Squad",
+     "source": "Imperium - Space Marines.json",
+     "weapons": [
+      {
+       "name": "Heavy Bolt Rifle",
+       "note": "×8, sergent compris"
+      },
+      {
+       "name": "Heavy Bolter",
+       "note": "×2"
+      },
+      {
+       "name": "Bolt pistol"
+      },
+      {
+       "name": "Ceramite Fists"
+      }
+     ]
+    }
+   ],
+   "bonuses": {
+    "Heavy Bolt Rifle": [
+     [
+      "xenos",
+      "+1 touche vs Necrons"
+     ]
+    ],
+    "Heavy Bolter": [
+     [
+      "xenos",
+      "+1 touche vs Necrons"
+     ]
+    ],
+    "Dirgesinger": [
+     [
+      "xenos",
+      "+1 touche vs Necrons"
+     ]
+    ],
+    "Psychic Tempest": [
+     [
+      "xenos",
+      "+1 touche vs Necrons"
+     ]
+    ]
+   },
+   "notes": [
+    "<b>Xenos Hunter</b> : toute l'unité a +1 pour toucher contre les Necrons (pas contre les Imperial Knights).",
+    "<b>Psychic Veil</b> : en phase de Commandement, 1 dé. Sur 1 : D3 blessures mortelles. Sur 2+ : l'unité ne peut être visée au tir que par des tireurs à 18\" ou moins.",
+    "<b>Unyielding in the Face of the Foe</b> et <b>Indomitable Defence</b> (Gravis Siege) : très solide sur un objectif.",
+    "Draxus est fragile (Endurance 3) : il reste à l'abri dans l'unité."
+   ],
+   "strats": [
+    [
+     "Stand Unyielding",
+     "tour 1 sur ta base"
+    ],
+    [
+     "Armour of Contempt"
+    ],
+    [
+     "Annihilating Force"
+    ],
+    [
+     "Storm of Fire"
+    ],
+    [
+     "Insane Bravery"
+    ]
+   ]
+  },
+  {
+   "id": "capgravis-lourds",
+   "label": "Capitaine Gravis + 10 Intercesseurs lourds",
+   "menu": "Capitaine Gravis et Intercesseurs lourds",
+   "role": "Centre · Enclume",
+   "points": "90 + 230 pts",
+   "datasheets": [
+    {
+     "name": "Captain in Gravis Armour",
+     "source": "Imperium - Space Marines.json"
+    },
+    {
+     "name": "Heavy Intercessor Squad",
+     "source": "Imperium - Space Marines.json",
+     "weapons": [
+      {
+       "name": "Heavy Bolt Rifle",
+       "note": "×8, sergent compris"
+      },
+      {
+       "name": "Heavy Bolter",
+       "note": "×2"
+      },
+      {
+       "name": "Bolt pistol"
+      },
+      {
+       "name": "Ceramite Fists"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "<b>Strategic Acumen</b> : le Capitaine choisit une Doctrine pour son unité à chaque phase de Commandement. Dévastateur = Storm of Fire +1 PA possible.",
+    "<b>Refuse to Yield</b> : -1 aux dégâts des attaques contre le Capitaine. Invulnérable 4+.",
+    "<b>Transhuman Strategist</b> : ne donne le PC que s'il est ton Warlord (ici, c'est le Capitaine Terminator).",
+    "Elle tient le <b>centre</b>. Tour 2 : hors de portée de charge ou derrière un écran."
+   ],
+   "strats": [
+    [
+     "Storm of Fire",
+     "+1 PA en Doctrine Dévastateur"
+    ],
+    [
+     "Armour of Contempt"
+    ],
+    [
+     "Suppression Volleys"
+    ],
+    [
+     "Hail of Vengeance"
+    ],
+    [
+     "Stand Unyielding"
+    ]
+   ]
+  },
+  {
+   "id": "capitaine-assault-terminators",
+   "label": "Capitaine Terminator + 10 Assault Terminators",
+   "menu": "Capitaine Terminator et Assault Terminators",
+   "role": "Marteau · Warlord",
+   "points": "110 + 390 pts",
+   "datasheets": [
+    {
+     "name": "Captain in Terminator Armour",
+     "source": "Imperium - Space Marines.json",
+     "weapons": [
+      {
+       "name": "Storm bolter"
+      },
+      {
+       "name": "Relic Weapon",
+       "note": "Capitaine"
+      }
+     ]
+    },
+    {
+     "name": "Terminator Assault Squad",
+     "source": "Imperium - Space Marines.json",
+     "models": [
+      "Assault Terminator w/ Storm Shield"
+     ],
+     "weapons": [
+      {
+       "name": "Thunder Hammer",
+       "note": "×10, sergent compris"
+      }
+     ]
+    }
+   ],
+   "bonuses": {
+    "Relic Weapon": [
+     [
+      "champion",
+      "Lethal Hits · Champion"
+     ]
+    ],
+    "Thunder Hammer": [
+     [
+      "champion",
+      "Lethal Hits · Champion"
+     ],
+     [
+      "terminatus",
+      "Sustained Hits 1 vs Monstre/Véhicule · après charge"
+     ]
+    ]
+   },
+   "notes": [
+    "<b>Champion of the First Company</b> (20 pts) : Lethal Hits sur toute l'unité au corps à corps. Indispensable contre le C'tan et les Knights.",
+    "<b>Terminatus Assault</b> : après une charge, les marteaux ont Sustained Hits 1 contre les monstres et les véhicules.",
+    "<b>Bouclier tempête</b> sur les 10 Terminators : invulnérable 4+.",
+    "<b>Teleport Homer</b> (1 fois par partie) : Rapid Ingress coûte 1 PC de moins, arrivée à 3\" du jeton.",
+    "<b>Terminator Storm Force</b> : +1 à la charge. <b>Unstoppable Valour</b> : relance les charges.",
+    "<b>Transhuman Strategist</b> : +1 PC par round tant qu'il est ton Warlord, même en réserve."
+   ],
+   "strats": [
+    [
+     "Tactical Dreadnought Fortitude"
+    ],
+    [
+     "Rapid Ingress"
+    ],
+    [
+     "Heroic Intervention",
+     "charge le C'tan à la fin de sa phase de Charge"
+    ],
+    [
+     "Command Re-roll",
+     "relance une charge ratée"
+    ],
+    [
+     "Gunship Extraction"
+    ]
+   ]
+  },
+  {
+   "id": "deathwatch-terminators",
+   "label": "5 Deathwatch Terminators",
+   "menu": "Deathwatch Terminators",
+   "role": "Réserve · Reprise d'objectif",
+   "points": "190 pts",
+   "datasheets": [
+    {
+     "name": "Deathwatch Terminator Squad",
+     "source": "Imperium - Space Marines.json"
+    }
+   ],
+   "notes": [
+    "Épées énergétiques : 5 attaques chacun, PA-2. Bon contre l'infanterie, faible contre les gros.",
+    "<b>Frappe en Profondeur</b> et <b>Teleport Homer</b>. Profitent du +1 à la charge (Terminator Storm Force).",
+    "Rôle : reprendre un objectif loin, finir une unité abîmée, ou faire écran devant tes Ballistus."
+   ],
+   "strats": [
+    [
+     "Rapid Ingress"
+    ],
+    [
+     "Tactical Dreadnought Fortitude"
+    ],
+    [
+     "Merciless Veterans"
+    ]
+   ]
+  },
+  {
+   "id": "ballistus",
+   "label": "3 × Ballistus Dreadnought",
+   "menu": "Ballistus Dreadnought",
+   "role": "Antichar · Artillerie",
+   "points": "150 + 150 + 170 pts",
+   "datasheets": [
+    {
+     "name": "Ballistus Dreadnought",
+     "source": "Imperium - Space Marines.json",
+     "weapons": [
+      {
+       "name": "Ballistus Lascannon"
+      },
+      {
+       "name": "Ballistus Missile Launcher"
+      },
+      {
+       "name": "Storm Bolters"
+      },
+      {
+       "name": "Armoured Feet"
+      }
+     ]
+    }
+   ],
+   "bonuses": {
+    "Ballistus Lascannon": [
+     [
+      "bstrike",
+      "Sustained Hits 1 à 24\""
+     ]
+    ],
+    "Ballistus Missile Launcher": [
+     [
+      "bstrike",
+      "Sustained Hits 1 à 24\""
+     ]
+    ],
+    "Storm Bolters": [
+     [
+      "bstrike",
+      "Sustained Hits 1 à 24\""
+     ]
+    ]
+   },
+   "notes": [
+    "<b>Ballistus Strike</b> : Sustained Hits 1 contre une cible à 24\" ou moins.",
+    "Les 3 <b>concentrent leur tir</b> sur une seule cible, la plus grosse.",
+    "<b>CO 4</b> chacun : un Ballistus près de ta base peut la reprendre tout en tirant.",
+    "Le 3e coûte 170 pts (+20 à partir de la 3e unité identique).",
+    "<b>Damaged</b> (malus quand il lui reste peu de PV), <b>Deadly Demise D3</b>."
+   ],
+   "strats": [
+    [
+     "Storm of Fire",
+     "inutile contre une bonne invulnérable"
+    ],
+    [
+     "Armour of Contempt"
+    ],
+    [
+     "Fire Overwatch"
+    ]
+   ]
+  },
+  {
+   "id": "reivers",
+   "label": "2 × 5 Reivers",
+   "menu": "Reivers",
+   "role": "Éclaireurs · Harcèlement",
+   "points": "85 + 85 pts",
+   "datasheets": [
+    {
+     "name": "Reiver Squad",
+     "source": "Imperium - Space Marines.json",
+     "weapons": [
+      {
+       "name": "Bolt Carbine"
+      },
+      {
+       "name": "Special-issue Bolt Pistol"
+      },
+      {
+       "name": "Monomolecular Combat Knife"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "<b>Scouts 6\"</b> : avant le round 1, mouvement gratuit de 6\". Pour prendre de l'avance vers un objectif ou te placer en écran.",
+    "<b>Grav-chutes</b> : Frappe en Profondeur. Tu peux les garder en réserve et les faire tomber sur un objectif adverse mal gardé.",
+    "<b>Grapnel Launchers</b> : traversent les figurines et ignorent la hauteur des décors quand ils bougent.",
+    "<b>Terror Troops</b> (aura) : chaque figurine ennemie à 3\" d'eux a -1 en CO. Collés à un objectif disputé, ils font baisser l'OC adverse.",
+    "<b>Fearsome Assault</b> : au début de la phase de Combat, chaque ennemi au contact d'eux fait un test de moral à -1. En cas d'échec, elle peut perdre son objectif.",
+    "<b>Precision</b> sur toutes leurs armes : ils peuvent viser un personnage caché dans une unité.",
+    "En écran devant ta base, ils empêchent un ennemi d'arriver en Frappe en Profondeur trop près (8\" autour d'eux)."
+   ],
+   "strats": [
+    [
+     "Rapid Ingress",
+     "arrivent sur un objectif dans son tour"
+    ],
+    [
+     "Go to Ground"
+    ],
+    [
+     "Insane Bravery"
+    ]
+   ]
+  }
+ ],
+ "stratTips": {
+  "Stand Unyielding": "Tour 1, sur ta base : tes Intercesseurs lourds peuvent ensuite partir, l'objectif reste à toi tant qu'il n'a pas plus de CO que toi dessus.",
+  "Tactical Dreadnought Fortitude": "Garde 2 PC pour protéger tes Assault Terminators (500 pts avec le Capitaine).",
+  "Storm of Fire": "+1 PA seulement si la Doctrine Dévastateur est active. Inutile contre une invulnérable 4+ ou 5+.",
+  "Rapid Ingress": "Fais tomber tes Terminators dans son tour, puis charge dans le tien. Avec le Teleport Homer, c'est 1 PC de moins une fois."
+ },
+ "doctrinesNote": "<details class=\"info\"><summary>Quelle Doctrine pour tes Capitaines ?</summary><div class=\"info-b\"><p><b>Strategic Acumen</b> : à chaque phase de Commandement, chaque Capitaine choisit une Doctrine <b>pour son unité seulement</b>.</p><ul><li><b>Capitaine Gravis</b> : Dévastateur (Storm of Fire +1 PA).</li><li><b>Capitaine Terminator</b> : Assaut (Avance puis charge), Tactique s'il est bloqué dans un mauvais combat.</li></ul><p>Reprendre la même Doctrine à chaque tour : pas tranché, mets-toi d'accord avec ton adversaire.</p></div></details>",
+ "pages": {
+  "tour": "<h2>Ton tour, phase par phase</h2>\n  <p class=\"lede\">La checklist de ce que tu fais à chaque phase. Touche un encadré bleu pour voir le détail. Rappel : chaque stratagème une fois par phase, et une unité ne peut recevoir qu'un seul stratagème par phase.</p>\n  <ol class=\"phases\">\n    <li><span class=\"num\">1</span><div><h3>Commandement</h3>\n      <ul>\n        <li>Prends ton <b>PC</b> (+1 au début du round grâce au Capitaine Terminator Warlord, même en réserve).</li>\n        <li><b>Doctrine d'armée</b> : <b>Dévastateur</b> 2 fois dans la partie (Devastator Mastery). Prends-la les tours où tu tires beaucoup.</li>\n        <li><b>Capitaine Gravis</b> (Strategic Acumen) : Dévastateur pour son unité.</li>\n        <li><b>Capitaine Terminator</b> (Strategic Acumen) : Assaut pour son unité.</li>\n        <li><b>Draxus</b> : lance le dé de <i>Psychic Veil</i>.</li>\n        <li>Fais les <b>tests de moral</b> des unités à moins de la moitié de leur effectif.</li>\n      </ul>\n      <details class=\"info\"><summary>Pourquoi la Doctrine Dévastateur ?</summary><div class=\"info-b\"><p>Seule, elle permet de tirer après une Avance. Son vrai intérêt : elle débloque le <b>+1 PA</b> de <b>Storm of Fire</b> <span class=\"cpi\">1 PC</span>. Tes Heavy Bolt Rifles passent de PA-1 à PA-2.</p><p>Reste immobile pour garder le <b>+1 pour toucher</b> de [HEAVY] : les deux bonus s'additionnent.</p><p>Strategic Acumen à chaque tour avec la même Doctrine : règle pas tranchée, mets-toi d'accord avec ton adversaire avant la partie.</p></div></details>\n      <details class=\"info\"><summary>Psychic Veil (Draxus)</summary><div class=\"info-b\"><p>Lance 1 dé. Sur <b>1</b> : son unité subit D3 blessures mortelles. Sur <b>2+</b> : jusqu'à ta prochaine phase de Commandement, son unité ne peut être visée au tir que par des tireurs à 18\" ou moins. Très utile contre une armée qui tire de loin.</p></div></details>\n    </div></li>\n    <li><span class=\"num\">2</span><div><h3>Mouvement</h3>\n      <ul>\n        <li><b>Tour 1</b> : une unité d'Intercesseurs lourds reste sur ta base. À la fin de la phase, <b>Stand Unyielding</b> <span class=\"cpi\">1 PC</span> : ta base est sécurisée, elle peut partir au tour suivant.</li>\n        <li><b>Intercesseurs lourds</b> : vont sur les objectifs et y restent (bonus de la Gravis Siege Force).</li>\n        <li>Tour 2 : garde-les <b>hors de portée de charge</b> ou derrière un écran. C'est ce qui t'a fait perdre le 22/11.</li>\n        <li><b>Ballistus</b> : restent derrière, bougent juste assez pour voir leur cible.</li>\n        <li><b>Reivers</b> : sur les flancs, vers les objectifs adverses mal gardés.</li>\n        <li><b>Terminators</b> (les deux unités) : en réserve, arrivée à partir du round 2.</li>\n      </ul>\n    </div></li>\n    <li><span class=\"num\">3</span><div><h3>Tir</h3>\n      <ul>\n        <li><b>Ballistus</b> : les 3 sur la même cible, la plus grosse (Sustained Hits 1 à 24\" ou moins).</li>\n        <li><b>Intercesseurs lourds</b> : immobiles = +1 pour toucher. L'unité de Draxus a encore +1 contre les Necrons.</li>\n        <li>1 stratagème par unité : <b>Storm of Fire</b> (+1 PA en Dévastateur), <b>Annihilating Force</b> (Lethal Hits) ou <b>Suppression Volleys</b> (test de moral à -1). Choisis.</li>\n      </ul>\n      <details class=\"info\"><summary>Storm of Fire ou Annihilating Force ?</summary><div class=\"info-b\"><p><b>Storm of Fire</b> ne sert à rien contre une cible avec une bonne invulnérable (C'tan 4+, Knight 5+ au tir) : prends <b>Annihilating Force</b>. Contre l'infanterie en armure, Storm of Fire en Dévastateur est meilleur.</p></div></details>\n    </div></li>\n    <li><span class=\"num\">4</span><div><h3>Charge</h3>\n      <ul>\n        <li><b>Assault Terminators</b> : +1 à la charge (Terminator Storm Force), le Capitaine relance la charge.</li>\n        <li>Charge ce qui menace tes objectifs, ou ce qui a déjà perdu des PV au tir.</li>\n      </ul>\n    </div></li>\n    <li><span class=\"num\">5</span><div><h3>Combat</h3>\n      <ul>\n        <li><b>Assault Terminators</b> : Lethal Hits (Champion of the First Company) + Sustained Hits 1 contre monstres et véhicules après une charge.</li>\n        <li>Contre un Knight : abîme-le d'abord au tir (8 à 12 PV), puis charge.</li>\n      </ul>\n    </div></li>\n    <li><span class=\"num\">⟲</span><div><h3>Son tour</h3>\n      <ul>\n        <li><b>Armour of Contempt</b> <span class=\"cpi\">1 PC</span> : quand il attaque tes Intercesseurs lourds sur un objectif.</li>\n        <li><b>Hail of Vengeance</b> <span class=\"cpi two\">2 PC</span> : il tue un de tes Space Marines au tir, ton unité lui tire dessus.</li>\n        <li><b>Rapid Ingress</b> <span class=\"cpi\">1 PC</span> : tes Terminators arrivent à la fin de son Mouvement (dès le round 2).</li>\n        <li><b>Heroic Intervention</b> <span class=\"cpi\">1 PC</span> et <b>Tactical Dreadnought Fortitude</b> <span class=\"cpi two\">2 PC</span> : voir le scénario « Contrer un C'tan ».</li>\n      </ul>\n    </div></li>\n  </ol>",
+  "plan": "<h2>Plan de jeu</h2>\n  <p class=\"lede\">Take and Hold contre les Necrons de ton ami. Ses listes changent à chaque partie : ce plan est polyvalent. Les Intercesseurs lourds tiennent les objectifs, les Ballistus tuent les gros, les Reivers harcèlent, les Terminators contre-attaquent.</p>\n  <div class=\"grid g2 plan\">\n    <div class=\"card\"><h3>Déploiement</h3><p>Une unité d'Intercesseurs lourds sur ta base, l'autre vers le centre. Les 3 Ballistus à couvert, avec une bonne vue. Les Reivers sur les flancs. Le Capitaine Terminator + 10 Assault Terminators et les 5 Deathwatch Terminators en réserve. Pose le <b>Teleport Homer</b> là où ils voudront arriver.</p></div>\n    <div class=\"card\"><h3>Tour 1</h3><p>Scouts 6\" des Reivers. <b>Stand Unyielding</b> sur ta base (1 PC). Les Intercesseurs lourds prennent le centre. Les Ballistus tirent sur la plus grosse menace.</p></div>\n    <div class=\"card\"><h3>Tour 2</h3><p>Ses unités de corps à corps arrivent : tes Intercesseurs lourds hors de sa portée de charge ou derrière un écran. Doctrine Dévastateur + Storm of Fire sur ce qui approche. Les Terminators tombent là où il est faible, ou attendent le C'tan.</p></div>\n    <div class=\"card\"><h3>Toute la partie</h3><p>Ne lâche jamais le centre. Les Reivers volent les objectifs (−1 CO aux ennemis à 3\"). Les Deathwatch Terminators reprennent un objectif ou finissent une unité abîmée. <b>Dépense tes PC</b> : Armour of Contempt, Storm of Fire, Stand Unyielding.</p></div>\n  </div>\n  <details class=\"info\"><summary>Les gros (C'tan, Knight)</summary><div class=\"info-b\"><p>Les 3 Ballistus l'usent au tir, puis les Assault Terminators chargent. Contre un Knight Warden déjà à 18 PV, tes 10 Assault Terminators avec Champion of the First Company le tuent <b>80 %</b> du temps (90 % s'il est à 14 PV).</p></div></details>",
+  "scenarios": "<h2>Scénarios</h2>\n  <p class=\"lede\">Plans de jeu préparés contre des menaces précises. Touche un scénario pour l'ouvrir.</p>\n\n  <details class=\"scn\">\n    <summary><span class=\"scn-t\">Contrer un C'tan</span><span class=\"scn-s\">C'tan Shard of the Nightbringer · Necrons</span></summary>\n    <div class=\"scn-body\">\n\n      <h3>L'ennemi</h3>\n      <div class=\"stats\"><div><b>M</b><span>10\"</span></div><div><b>E</b><span>11</span></div><div><b>Svg</b><span>3+</span></div><div><b>PV</b><span>16</span></div><div><b>Cd</b><span>6+</span></div><div><b>CO</b><span>4</span></div><div><b>Inv</b><span>4+</span></div></div>\n      <ul class=\"ab\">\n        <li><b>Très résistant</b> : Feel No Pain 5+, <b>Necrodermis</b> (-1 aux dégâts de chaque attaque), invulnérable 4+.</li>\n        <li><b>Faux en Strike</b> : 6 attaques, 2+, F14, PA-4, D6+2, Devastating Wounds. Tes Ballistus n'ont <b>aucune sauvegarde</b> contre elle.</li>\n        <li><b>Drain Life</b> : à la fin de chaque combat, sur 4+, D3 blessures mortelles à chaque unité ennemie à 6\".</li>\n        <li><b>Deep Strike</b> : il peut arriver n'importe où à plus de 8\" de tes unités, puis charger.</li>\n      </ul>\n\n      <h3>La règle d'or</h3>\n      <p>Celui qui frappe en premier gagne. S'il charge un Ballistus, il le tue <b>7 fois sur 10</b> : c'est ton marteau qui doit l'engager, pas lui qui doit choisir sa cible.</p>\n\n      <h3>Cas 1 : il arrive en Deep Strike sur ta base</h3>\n      <p class=\"small\">Le plan principal. Tes Assault Terminators et le Capitaine restent en réserve tant que le C'tan n'est pas apparu.</p>\n      <ol class=\"steps\">\n        <li><span class=\"ph\">Son Mouvement</span><span>Le C'tan tombe. À la fin de la phase, <b>Rapid Ingress</b> <span class=\"cpi\">1 PC</span> : tes Terminators arrivent à 9-10\" de lui, du côté de ta base.</span></li>\n        <li><span class=\"ph\">Sa Charge</span><span>Il charge ta base. À la fin de la phase, <b>Heroic Intervention</b> (<i>Leap to Defend</i>) <span class=\"cpi\">1 PC</span> : tes Terminators le chargent. +1 à la charge et relance du Capitaine.</span></li>\n        <li><span class=\"ph\">Son Combat</span><span>Il frappe en premier. S'il vise tes Terminators : <b>Tactical Dreadnought Fortitude</b> <span class=\"cpi two\">2 PC</span>. Puis tes Terminators frappent tout de suite, avec Sustained Hits 1 (charge) et Lethal Hits (Capitaine). À 10 Terminators, ils lui font ~10 dégâts.</span></li>\n        <li><span class=\"ph\">Ton tour</span><span>Ils frappent une 2e fois. Si besoin, <b>Command Re-roll</b> <span class=\"cpi\">1 PC</span> sur une attaque ratée.</span></li>\n      </ol>\n      <div class=\"res\">\n        <div class=\"res-row\"><div class=\"res-h\">S'il frappe ta base</div><div class=\"res-g\"><div><b>Victoire</b><span>96 %</span></div><div><b>Tué avant de refrapper</b><span>10 %</span></div><div><b>Terminators restants</b><span>8 / 11</span></div></div></div>\n        <div class=\"res-row\"><div class=\"res-h\">S'il frappe tes Terminators (avec Fortitude)</div><div class=\"res-g\"><div><b>Victoire</b><span>74 %</span></div><div><b>Tué avant de refrapper</b><span>4 %</span></div><div><b>Terminators restants</b><span>6 / 11</span></div></div></div>\n      </div>\n      <p class=\"small\">Il tue au plus 1 Terminator par attaque, donc 6 au maximum, et en pratique 1 ou 2. Il ne peut pas détruire l'escouade en un combat. Garde bien les <b>10</b> Assault Terminators : à 5, la victoire tombe à 10 % (base) et 2 % (Terminators).</p>\n\n      <h3>Cas 2 : il est sur la table dès le début</h3>\n      <ol class=\"steps\">\n        <li><span class=\"ph\">Toute la partie</span><span>Tes Ballistus restent loin de lui : il bouge de 10\" et charge ensuite. Les Reivers et les Deathwatch Terminators se mettent entre lui et tes Ballistus.</span></li>\n        <li><span class=\"ph\">Ton Tir</span><span>Les 3 Ballistus (Sustained Hits 1 à 24\" ou moins) et les Intercesseurs lourds de Draxus (+1 pour toucher contre les Necrons, avec <b>Annihilating Force</b> <span class=\"cpi\">1 PC</span>) l'usent avant le combat. <i>Storm of Fire</i> ne sert à rien contre lui : son invulnérable 4+ ne bouge pas.</span></li>\n        <li><span class=\"ph\">Ta Charge</span><span>Le marteau arrive en Frappe en Profondeur (ou par le Teleport Homer) à 9\" de lui et le charge : +1 à la charge, relance du Capitaine.</span></li>\n        <li><span class=\"ph\">Ton Combat</span><span>Tes Terminators frappent en premier avec Sustained Hits 1 (charge) et Lethal Hits (Capitaine).</span></li>\n      </ol>\n      <p class=\"small\">Ce cas n'a pas été simulé pour cette liste. Les chiffres du cas 1 donnent l'ordre de grandeur quand le marteau l'engage.</p>\n\n      <h3>Prépare ta base</h3>\n      <ul class=\"ab\">\n                <li>Ta base est <b>sécurisée</b> (Stand Unyielding au tour 1) et gardée par un Ballistus à distance : s'il tombe dessus, il perd son tour à reprendre un objectif vide.</li>\n        <li>Les <b>Reivers</b> en écran : autour d'eux, il ne peut pas arriver à moins de 8\".</li>\n      </ul>\n\n      <h3>Les PC</h3>\n      <p>Le plan coûte <b>4 PC</b> : Rapid Ingress (Mouvement), Heroic Intervention (Charge) et Fortitude (Combat). C'est autorisé sur la même unité, car il n'y a qu'<b>un stratagème par phase</b>.</p>\n      <p>Tu gagnes <b>3 PC par round</b> : 1 à ta phase de Commandement, 1 à la sienne, et 1 grâce au Capitaine (même en réserve). Le C'tan ne peut pas arriver avant le round 2. Au moment où il tombe au round 2, tu as donc :</p>\n      <div class=\"res\">\n        <div class=\"res-row\"><div class=\"res-h\">Tu joues en premier</div><div class=\"res-g\"><div><b>PC disponibles</b><span>6</span></div><div><b>Tu peux dépenser avant</b><span>2 PC</span></div><div><b>Jouable</b><span>Dès le round 2</span></div></div></div>\n        <div class=\"res-row\"><div class=\"res-h\">Il joue en premier</div><div class=\"res-g\"><div><b>PC disponibles</b><span>5</span></div><div><b>Tu peux dépenser avant</b><span>1 PC</span></div><div><b>Jouable</b><span>Dès le round 2</span></div></div></div>\n      </div>\n      <p class=\"small\">Sans compter d'éventuels PC de départ. S'il attend le round 3, tu as 3 PC de plus : tu peux jouer normalement au round 2.</p>\n\n      <p class=\"small\">Cas 1 : 40 000 combats par cas (13/11), simulés avec 9 marteaux et un sergent à griffes ; ici les 10 ont un marteau, au moins aussi efficace contre un monstre. Version prudente : charge réussie, le C'tan frappe en premier à chaque combat, Drain Life compté, sans Command Re-roll. Hypothèses : aucun stratagème Necron, la faux toujours en Strike, Heroic Intervention compte comme une charge (Terminatus Assault). Vérifie ce dernier point dans BattleBase.</p>\n    </div>\n  </details>"
+ }
+}

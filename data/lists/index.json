@@ -1,6 +1,12 @@
 {
- "default": "celestial-lions-2000",
+ "default": "cl-2k-anti-necron",
  "lists": [
+  {
+   "id": "cl-2k-anti-necron",
+   "name": "CL - 2K - Anti-Necron",
+   "points": "1990 / 2000 pts",
+   "file": "cl-2k-anti-necron.json"
+  },
   {
    "id": "celestial-lions-2000",
    "name": "Celestial Lions 2000pts",

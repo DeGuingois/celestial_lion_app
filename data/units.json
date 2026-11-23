@@ -1330,6 +1330,215 @@
     }
    ],
    "source": "Imperium - Space Marines.json"
+  },
+  "Inquisitor Draxus": {
+   "name": "Inquisitor Draxus",
+   "pts": 110,
+   "models": [
+    {
+     "name": "Inquisitor Draxus",
+     "M": "6\"",
+     "T": "3",
+     "Sv": "3+",
+     "W": "4",
+     "Ld": "6+",
+     "OC": "1",
+     "Inv": "5+"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Keywords",
+     "text": "Leader, Assigned Agents, Xenos Hunter, Authority of the Inquisition, Psychic Veil (Psychic). Agents of the Imperium, Epic Hero, Psyker. Source : export BattleBase du 23/11/2026."
+    }
+   ],
+   "rules": [
+    "Leader"
+   ],
+   "weapons": [
+    {
+     "name": "Dirgesinger",
+     "type": "ranged",
+     "profiles": [
+      {
+       "label": null,
+       "range": "18\"",
+       "A": "4",
+       "skill": "3+",
+       "S": "4",
+       "AP": "0",
+       "D": "2",
+       "keywords": [
+        "Anti-infantry 4+",
+        "Devastating Wounds",
+        "Assault"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Psychic Tempest",
+     "type": "ranged",
+     "profiles": [
+      {
+       "label": null,
+       "range": "18\"",
+       "A": "6",
+       "skill": "3+",
+       "S": "6",
+       "AP": "0",
+       "D": "2",
+       "keywords": [
+        "Psychic",
+        "Sustained Hits 2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Power fist",
+     "type": "melee",
+     "profiles": [
+      {
+       "label": null,
+       "range": "Melee",
+       "A": "3",
+       "skill": "3+",
+       "S": "6",
+       "AP": "-2",
+       "D": "2",
+       "keywords": []
+      }
+     ]
+    }
+   ],
+   "source": "Imperium - Space Marines.json"
+  },
+  "Captain in Gravis Armour": {
+   "name": "Captain in Gravis Armour",
+   "pts": 90,
+   "models": [
+    {
+     "name": "Captain in Gravis Armour",
+     "M": "5\"",
+     "T": "6",
+     "Sv": "3+",
+     "W": "6",
+     "Ld": "6+",
+     "OC": "1",
+     "Inv": "4+"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Keywords",
+     "text": "Leader, Combat Doctrines, Transhuman Strategist, Strategic Acumen, Refuse to Yield. Gravis. Source : export BattleBase du 23/11/2026."
+    }
+   ],
+   "rules": [
+    "Leader"
+   ],
+   "weapons": [
+    {
+     "name": "Master-crafted Heavy Bolt Rifle",
+     "type": "ranged",
+     "profiles": [
+      {
+       "label": null,
+       "range": "30\"",
+       "A": "2",
+       "skill": "2+",
+       "S": "6",
+       "AP": "-1",
+       "D": "3",
+       "keywords": [
+        "Assault",
+        "Heavy",
+        "Rapid Fire 1"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Master-crafted Power Weapon",
+     "type": "melee",
+     "profiles": [
+      {
+       "label": null,
+       "range": "Melee",
+       "A": "6",
+       "skill": "2+",
+       "S": "6",
+       "AP": "-2",
+       "D": "2",
+       "keywords": []
+      }
+     ]
+    }
+   ],
+   "source": "Imperium - Space Marines.json"
+  },
+  "Deathwatch Terminator Squad": {
+   "name": "Deathwatch Terminator Squad",
+   "pts": 190,
+   "models": [
+    {
+     "name": "Deathwatch Terminator",
+     "M": "5\"",
+     "T": "6",
+     "Sv": "2+",
+     "W": "3",
+     "Ld": "6+",
+     "OC": "1",
+     "Inv": "4+"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Keywords",
+     "text": "Deep Strike, Combat Doctrines, Teleport Homer, Terminatus Assault. Terminator. Source : export BattleBase du 23/11/2026."
+    }
+   ],
+   "rules": [
+    "Deep Strike"
+   ],
+   "weapons": [
+    {
+     "name": "Storm Bolter",
+     "type": "ranged",
+     "profiles": [
+      {
+       "label": null,
+       "range": "24\"",
+       "A": "2",
+       "skill": "3+",
+       "S": "5",
+       "AP": "-1",
+       "D": "1",
+       "keywords": [
+        "Rapid Fire 2"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Power Weapon",
+     "type": "melee",
+     "profiles": [
+      {
+       "label": null,
+       "range": "Melee",
+       "A": "5",
+       "skill": "3+",
+       "S": "5",
+       "AP": "-2",
+       "D": "1",
+       "keywords": []
+      }
+     ]
+    }
+   ],
+   "source": "Imperium - Space Marines.json"
   }
  }
 }
