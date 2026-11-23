@@ -59,6 +59,10 @@
   "biologis": [
    "Vivispectral Analysis Targeting",
    "Apothecary Biologis : les attaques de son unité ont Lethal Hits contre tout ce qui n'est pas un véhicule (chaque 6 pour toucher blesse automatiquement)."
+  ],
+  "xenos": [
+   "Xenos Hunter",
+   "Inquisitor Draxus : son unité a +1 pour toucher contre les unités qui ne sont ni IMPERIUM ni CHAOS (les Necrons, oui ; les Imperial Knights, non)."
   ]
  },
  "doctrines": {
