@@ -1,6 +1,12 @@
 {
- "default": "cl-2k-anti-necron",
+ "default": "cl-2k-anti-necron-knight",
  "lists": [
+  {
+   "id": "cl-2k-anti-necron-knight",
+   "name": "CL - 2K - ANTI-NECRON - KNIGHT",
+   "points": "2000 / 2000 pts",
+   "file": "cl-2k-anti-necron-knight.json"
+  },
   {
    "id": "cl-2k-anti-necron",
    "name": "CL - 2K - Anti-Necron",
