@@ -993,6 +993,10 @@
     {
      "name": "Damaged: 1-9 Wounds Remaining",
      "text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+    },
+    {
+     "name": "Gallant's Duty (Bondsman)",
+     "text": "While a model is affected by this ability, you can re-roll Charge rolls made for that model and each time that model makes a melee attack, you can re-roll the Hit roll. (Bondsman : ne s'utilise que sur un Knight ARMIGER ami à 12\". Sans Armiger dans l'armée, cette capacité ne sert pas.)"
     }
    ],
    "rules": [
@@ -1534,6 +1538,103 @@
        "AP": "-2",
        "D": "1",
        "keywords": []
+      }
+     ]
+    }
+   ],
+   "source": "Imperium - Space Marines.json"
+  },
+  "Lieutenant in Phobos Armour": {
+   "name": "Lieutenant in Phobos Armour",
+   "pts": 40,
+   "models": [
+    {
+     "name": "Lieutenant in Phobos Armour",
+     "M": "8\"",
+     "T": "4",
+     "Sv": "3+",
+     "W": "4",
+     "Ld": "6+",
+     "OC": "1",
+     "Inv": ""
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Tactical Precision",
+     "text": "This unit's attacks have [LETHAL HITS: non-MONSTER/VEHICLE]."
+    },
+    {
+     "name": "Demi-company Commander (Once per turn, per unit)",
+     "text": "When a friendly CAPTAIN unit uses its Strategic Acumen ability, you can use this ability. If you do, the selected combat doctrine is active for this unit until the start of your next Command phase."
+    },
+    {
+     "name": "Support",
+     "text": "This model can be attached to the following units: ELIMINATOR SQUAD, INCURSOR SQUAD, INFILTRATOR SQUAD, REIVER SQUAD, SPECTRUS KILL TEAM, WOLF SCOUTS"
+    },
+    {
+     "name": "Keywords",
+     "text": "Character, Explosives, Imperium, Infantry, Phobos, Smoke. Faction : Adeptus Astartes. Capacités de base : Infiltrators, Support, Scouts 6\", Deep Strike, Combat Doctrines. Socle 40 mm. Source : capture BattleBase du 04/12/2026."
+    }
+   ],
+   "rules": [
+    "Support",
+    "Infiltrators",
+    "Scouts 6\"",
+    "Deep Strike"
+   ],
+   "weapons": [
+    {
+     "name": "Master-crafted bolt carbine",
+     "type": "ranged",
+     "profiles": [
+      {
+       "label": null,
+       "range": "24\"",
+       "A": "2",
+       "skill": "2+",
+       "S": "4",
+       "AP": "0",
+       "D": "2",
+       "keywords": []
+      }
+     ]
+    },
+    {
+     "name": "Special-issue Bolt Pistol",
+     "type": "ranged",
+     "profiles": [
+      {
+       "label": null,
+       "range": "12\"",
+       "A": "1",
+       "skill": "2+",
+       "S": "5",
+       "AP": "-2",
+       "D": "2",
+       "keywords": [
+        "Close-quarters",
+        "Precision"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Monomolecular Combat Blades",
+     "type": "melee",
+     "profiles": [
+      {
+       "label": null,
+       "range": "Melee",
+       "A": "6",
+       "skill": "2+",
+       "S": "5",
+       "AP": "-1",
+       "D": "1",
+       "keywords": [
+        "Precision",
+        "Sustained Hits 1"
+       ]
       }
      ]
     }

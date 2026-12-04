@@ -63,6 +63,18 @@
   "xenos": [
    "Xenos Hunter",
    "Inquisitor Draxus : son unité a +1 pour toucher contre les unités qui ne sont ni IMPERIUM ni CHAOS (les Necrons, oui ; les Imperial Knights, non)."
+  ],
+  "vigilance": [
+   "Honour of Vigilance",
+   "Amélioration du Capitaine Gravis : les tirs de toute son unité ont Lethal Hits (chaque 6 pour toucher blesse automatiquement). Si la Doctrine Dévastateur est active, l'unité relance aussi ses jets d'Avance."
+  ],
+  "mforged": [
+   "Master-forged Firearms",
+   "Amélioration du Capitaine : ses armes de tir (lui seul) ont +1 Attaque, +1 Force, +1 PA et +1 Dégât. Son Storm bolter devient 3A F6 PA-2 D2."
+  ],
+  "tprecision": [
+   "Tactical Precision",
+   "Lieutenant in Phobos Armour : les attaques de son unité ont Lethal Hits contre tout ce qui n'est ni MONSTER ni VEHICLE."
   ]
  },
  "doctrines": {
